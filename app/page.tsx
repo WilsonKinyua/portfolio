@@ -18,6 +18,7 @@ import { StatsBanner, Testimonials, CompanyLogos } from '@/components/social-pro
 import WorkWithMe from '@/components/work-with-me';
 import { profile } from '@/data';
 import { BookCallButton, ViewResumeButton } from '@/components/cta';
+import Projects from '@/components/projects';
 
 export default function Home() {
   useEffect(() => {
@@ -34,6 +35,7 @@ export default function Home() {
     { name: "About", url: "https://www.wilsonkinyua.com#about" },
     { name: "Services", url: "https://www.wilsonkinyua.com#services" },
     { name: "Case Studies", url: "https://www.wilsonkinyua.com#case-studies" },
+    { name: "Projects", url: "https://www.wilsonkinyua.com#projects" },
     { name: "Resume", url: "https://www.wilsonkinyua.com#resume" },
     { name: "Contact", url: "https://www.wilsonkinyua.com#contact" }
   ];
@@ -155,6 +157,20 @@ export default function Home() {
             Book a Free Strategy Call
           </BookCallButton>
         </div>
+      </section>
+
+      {/* Projects Section */}
+      <section className="my-20" id="projects" data-aos="fade-up" aria-label="Projects">
+        <p className="text-sm uppercase font-semibold tracking-wide text-center">
+          Selected Work
+        </p>
+        <h2 className="text-center lg:text-4xl text-2xl my-5">
+          Recent <span className="text-primary">Projects</span>
+        </h2>
+        <p className="text-center mb-10 max-w-3xl mx-auto text-muted-foreground">
+          A compact look at production websites, apps, and platforms across client and product work.
+        </p>
+        <Projects />
       </section>
 
       {/* Productized Offers Section */}

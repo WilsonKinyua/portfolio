@@ -30,6 +30,14 @@ export default function Footer() {
                             </li>
                             <li>
                                 <Link
+                                    href="#projects"
+                                    className="transition duration-500 hover:text-primary"
+                                >
+                                    Projects
+                                </Link>
+                            </li>
+                            <li>
+                                <Link
                                     href="#services"
                                     className="transition duration-500 hover:text-primary"
                                 >

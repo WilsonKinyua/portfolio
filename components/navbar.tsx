@@ -68,6 +68,13 @@ export default function Navbar() {
                             </Link>
                         </NavigationMenuItem>
                         <NavigationMenuItem>
+                            <Link href="#projects" legacyBehavior passHref>
+                                <NavigationMenuLink className={navigationMenuTriggerStyle()}>
+                                    Projects
+                                </NavigationMenuLink>
+                            </Link>
+                        </NavigationMenuItem>
+                        <NavigationMenuItem>
                             <Link href="#offers" legacyBehavior passHref>
                                 <NavigationMenuLink className={navigationMenuTriggerStyle()}>
                                     Services
@@ -90,7 +97,7 @@ export default function Navbar() {
                         </NavigationMenuItem>
                         <NavigationMenuItem>
                             <Sheet>
-                                <SheetTrigger>
+                                <SheetTrigger asChild>
                                     <Button
                                         className="font-semibold"
                                     >
@@ -172,6 +179,14 @@ export default function Navbar() {
                                                 className="transition duration-500 hover:text-primary"
                                             >
                                                 Work
+                                            </Link>
+                                        </li>
+                                        <li>
+                                            <Link
+                                                href="#projects"
+                                                className="transition duration-500 hover:text-primary"
+                                            >
+                                                Projects
                                             </Link>
                                         </li>
                                         <li>
